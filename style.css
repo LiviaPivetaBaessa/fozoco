@@ -1,0 +1,529 @@
+/* Configurações Gerais */
+:root {
+    --dark-teal: #004b4d;
+    --light-teal: #82b1b1;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+/* Barra Superior */
+.top-bar {
+    background-color: var(--dark-teal);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* Logo e Navbar */
+.navbar-brand h1 {
+    letter-spacing: 8px;
+    font-size: 28px;
+}
+.logo-subtext {
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-top: -5px;
+}
+.nav-link {
+    color: #111 !important;
+    font-size: 12px !important;
+}
+
+/* --- HERO SECTION (AQUI ESTÁ O AJUSTE DA IMAGEM) --- */
+.hero-section {
+    height: 500px; /* Mesma altura da sua imagem */
+    width: 100%;
+    overflow: hidden;
+    background-color: #f8f8f8;
+}
+
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Caminho da sua imagem */
+    background-image: url('imagens/Home_Page_Collection_-_Desktop_1600_x_500_px_4.webp');
+    background-size: cover;    /* Faz a imagem preencher tudo sem sobrar espaço */
+    background-position: center; /* Centraliza a imagem */
+    z-index: 0;
+}
+
+.container-hero {
+    z-index: 2; /* Garante que o texto fique na frente da imagem */
+}
+
+.text-teal {
+    color: var(--dark-teal);
+    line-height: 0.85;
+}
+
+.display-3 { font-size: 3.5rem; }
+.display-1 { font-size: 5.5rem; }
+
+/* Botão Nova Coleção */
+.btn-pill-teal {
+    background-color: var(--light-teal);
+    color: white !important;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 12px 45px !important;
+    border: none;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.btn-pill-teal:hover {
+    background-color: var(--dark-teal);
+    transform: scale(1.05);
+}
+
+/* Widget de Avaliações */
+.reviews-tab {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    background-color: #333;
+    color: white;
+    padding: 10px 25px;
+    transform: rotate(-90deg);
+    transform-origin: right bottom;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px 5px 0 0;
+    z-index: 10;
+}
+
+/* Indicadores de Carousel */
+.carousel-indicators-custom {
+    position: absolute;
+    bottom: 30px;
+    right: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.carousel-indicators-custom span {
+    width: 6px;
+    height: 6px;
+    background-color: #bbb;
+    border-radius: 50%;
+}
+.carousel-indicators-custom span.active {
+    background-color: #333;
+    width: 9px;
+    height: 9px;
+}
+
+/* Barra de Benefícios */
+.features-bar {
+    background-color: var(--dark-teal);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.border-start-custom {
+    border-left: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .display-3 { font-size: 2rem; }
+    .display-1 { font-size: 3rem; }
+    .hero-section { height: 400px; }
+    .border-start-custom { border-left: none; }
+    .carousel-indicators-custom { right: 20px; }
+}
+
+/* Botões de Filtro */
+.btn-filter {
+    border-radius: 30px;
+    background-color: #f5f5f5;
+    color: #666;
+    padding: 10px 25px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-filter.active, .btn-filter:hover {
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+/* Card de Produto */
+.product-card {
+    position: relative;
+    padding: 10px;
+}
+
+.product-image-container {
+    background-color: #fff;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.product-image-container img {
+    max-height: 150px;
+    object-fit: contain;
+}
+
+/* Badges (Etiquetas) */
+.badge-custom {
+    position: absolute;
+    top: 0;
+    left: 20px;
+    padding: 4px 15px;
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    z-index: 5;
+}
+.badge-orange { background-color: #e67e22; } /* Cor 'NOVO' */
+.badge-teal { background-color: #004d4d; border-radius: 20px;} /* Cor 'Desconto' */
+
+/* Informações do Produto */
+.product-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.price-now {
+    color: #004d4d;
+    font-weight: 700;
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.price-old {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.product-installments {
+    font-size: 11px;
+    color: #444;
+    margin-top: 5px;
+}
+
+.product-colors {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+}
+
+/* Setas de Navegação Custom */
+.carousel-control-prev-custom, .carousel-control-next-custom {
+    position: absolute;
+    top: 35%;
+    width: 40px;
+    height: 40px;
+    background: #f8f8f8;
+    border: 1px solid #eee;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    color: #ccc;
+}
+.carousel-control-prev-custom { left: 15px; }
+.carousel-control-next-custom { right: 15px; }
+
+/* Barra Infinita (Rodapé da imagem) */
+.infinite-bar {
+    background-color: #004d4d;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.marquee-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(-100%, 0); }
+}
+
+/* Estilo das Categorias */
+.category-link {
+    text-decoration: none;
+    color: white;
+}
+
+.category-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden; /* Importante para o zoom não sair do quadrado */
+    aspect-ratio: 1 / 1.1; /* Mantém a proporção retangular/quadrada */
+}
+
+.category-img-wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+.category-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease; /* Tempo da animação de zoom */
+}
+
+/* Efeito de aumentar a imagem no hover */
+.category-item:hover .category-img-wrapper img {
+    transform: scale(1.1); /* Aumenta 10% */
+}
+
+/* Texto sobre a imagem */
+.category-text-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 2;
+}
+
+.category-text-overlay h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3); /* Melhora a leitura sobre a foto */
+}
+
+/* Ajuste responsivo para telas pequenas */
+@media (max-width: 768px) {
+    .category-text-overlay h4 {
+        font-size: 1.1rem;
+    }
+    .category-text-overlay {
+        bottom: 10px;
+        left: 10px;
+    }
+}
+
+/* Barra Marquee (Rodapé) */
+.ticker-bar {
+    background-color: #004d4d; /* Cor teal original */
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    display: flex;
+}
+
+.ticker-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: tickerMove 40s linear infinite;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.ticker-content span {
+    margin-right: 50px; /* Espaço entre os textos */
+}
+
+@keyframes tickerMove {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(-100%, 0); }
+}
+
+/* Ajustes para a seção de informação */
+.info-title {
+    color: #333;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    font-size: 2.2rem; /* Ajuste conforme necessário */
+}
+
+.info-description {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.info-list li {
+    display: flex;
+    align-items: flex-start;
+    font-size: 15px;
+    font-weight: 500;
+    color: #444;
+}
+
+.info-list .bi-check2 {
+    color: #333;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.info-img-wrapper img {
+    width: 100%;
+    /* Opcional: Adiciona uma leve sombra para profundidade se desejar */
+    /* box-shadow: 0 10px 30px rgba(0,0,0,0.05); */
+}
+
+/* Responsividade para o título em telas menores */
+@media (max-width: 768px) {
+    .info-title {
+        font-size: 1.8rem;
+        margin-top: 20px;
+    }
+}
+
+/* Estilo específico para a descrição menor */
+.info-description-small {
+    font-size: 13px;
+    line-height: 1.5;
+    max-width: 90%;
+}
+
+/* Botão Customizado (Borda fina e texto espaçado) */
+.btn-outline-foco {
+    border: 1px solid #82b1b1; /* Cor teal clara do seu projeto */
+    color: #004b4d;
+    padding: 12px 40px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-outline-foco:hover {
+    background-color: #004b4d;
+    color: white;
+    border-color: #004b4d;
+}
+
+/* Reutilizando/Ajustando as listas da seção anterior */
+.info-list li {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Ajuste de ordem no mobile: Imagem aparece primeiro */
+@media (max-width: 768px) {
+    .order-1 { order: 1 !important; }
+    .order-2 { order: 2 !important; }
+    
+    .info-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Configurações do Footer */
+.footer-wrapper {
+    background-color: #1b6d71; /* Teal Escuro */
+    position: relative;
+    padding-bottom: 30px;
+}
+
+/* Efeito da Onda no Topo do Footer */
+.footer-wave {
+    position: absolute;
+    top: -50px; /* Ajusta para encontrar com a seção branca */
+    left: 0;
+    width: 100%;
+    line-height: 0;
+    z-index: 1;
+}
+
+.footer-wave svg {
+    display: block;
+    width: 100%;
+    height: 60px;
+}
+
+.footer-content {
+    padding-top: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Estilo dos Links */
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+/* Caixa de Atendimento Laranja */
+.atendimento-box {
+    background-color: #e67e22; /* Laranja da imagem */
+    color: white;
+    padding: 60px 40px;
+    border-radius: 4px;
+    height: 100%;
+}
+
+.atendimento-box h3 {
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+/* Ícones de Benefícios Superior */
+.benefit-icon {
+    color: #1b6d71;
+}
+
+/* Redes Sociais no Bottom Bar */
+.social-icons a {
+    color: white;
+    font-size: 18px;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .footer-wave { top: -30px; }
+    .footer-wave svg { height: 40px; }
+    .atendimento-box {
+        margin-top: 20px;
+        padding: 30px 20px;
+    }
+    .social-icons {
+        text-align: center;
+    }
+    .social-icons a {
+        margin: 0 10px;
+    }
+}
